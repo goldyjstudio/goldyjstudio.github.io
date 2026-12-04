@@ -343,7 +343,7 @@
 <div class="scene">
   <div class="wrap">
 
-    <p class="notice">이 페이지에는 쿠팡 파트너스 활동으로 일정액의 수수료를 받을 수 있는 링크가 포함되어 있습니다.</p>
+    <p class="notice">[광고] 쿠팡 파트너스 활동으로 일정액의 수수료를 받습니다.</p>
 
     <header>
       <p class="pill">국내여행 · 숙소추천 · 1분 컷</p>
@@ -377,7 +377,7 @@
 
     <main>
       <section class="group shopping" aria-labelledby="g-shop">
-        <h2 id="g-shop">영상 속 추천템</h2>
+        <h2 id="g-shop">영상 속 숙소·추천템</h2>
         <form class="find" id="find" role="search" hidden>
           <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off"
                  placeholder="영상 번호, 장소, 상품 이름 (예: 42, 강릉)" aria-label="영상 번호나 장소, 상품 이름으로 찾기">
@@ -389,7 +389,7 @@
           <li>
             <a class="link" href="https://influencers.coupang.com/s/goldyjin" target="_blank" rel="noopener">
               <span class="icon cp" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#e5352b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></svg></span>
-              <span class="text"><span class="name">쿠팡 쉘위고 트립 스토어</span><span class="sub">쿠팡에서 여행템 모아 보기</span></span>
+              <span class="text"><span class="name">쿠팡 쉘위고 트립 스토어</span><span class="sub">숙소·여행템 모아 보기</span></span>
             </a>
           </li>
           <li>
@@ -422,6 +422,9 @@
      최근 영상 3편(FIRST)만 먼저 보이고, "이전 영상 더 보기"를 누를 때마다 5편(STEP)씩 늘어나요.
      주소 끝에 #번호 를 붙이면 그 영상의 추천템이 바로 보여요 (예: https://goldyjstudio.github.io/#42). */
   const VIDEOS = [
+    { no: 1, title: "방마다 미끄럼틀 있는 실내 수영장, 숲속 독채", items: [
+      { name: "1번. 방마다 미끄럼틀 있는 실내 수영장, 숲속 독채 🛝", url: "https://influencers.coupang.com/s/goldyjin", img: "img/p/1-1.jpg", shop: "쿠팡" },
+    ] },
     // { no: 1, title: "강릉 오션뷰 숙소", items: [
     //   { name: "상품 이름", url: "https://link.coupang.com/a/...", img: "img/p/1-1.jpg", shop: "쿠팡" },
     // ] },
@@ -490,7 +493,7 @@
       const no = el("span", "vno", v.no);
       no.setAttribute("aria-label", v.no + "번 영상");
       const title = el("span", "vtitle");
-      title.append(el("b", null, v.title || ""), document.createTextNode("영상 속 추천템 " + v.items.length + "개"));
+      title.append(el("b", null, v.title || ""), document.createTextNode("영상 속 숙소·추천템 " + v.items.length + "개"));
       head.append(no, title);
       const ul = el("ul", "vitems");
       v.items.forEach(p => ul.append(itemRow(v, p)));
